@@ -1,0 +1,11 @@
+{
+  "name": "committee-recommendation-application",
+  "version": "1.0.0",
+  "description": "기술사회 등 협회(추천기관)를 경유하는 위원(품질점검단·자문위원·평가위원 등) 추천 모집 메일을 받아 추천서·추천명단·재직증명서·증빙을 갖추고, 협회에 직인 요청 메일 초안을 만드는 스킬. 개인정보는 사용자 이력 파일에서 읽는다.",
+  "author": {
+    "name": "기술법인 진성 (Jinseong Technical Corporation)"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/byungiri/committee-recommendation-application",
+  "keywords": ["위원추천", "추천서", "품질점검단", "자문위원", "기술사회", "hwpx", "claude-skill"]
+}

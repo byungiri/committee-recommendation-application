@@ -1,0 +1,34 @@
+# OS·편집기
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+.idea/
+
+# 백업·임시 파일
+*.bak
+*.tmp
+~$*
+_백업/
+dist/
+
+# 실제 개인정보가 담긴 이력 파일 (견본 profile.example.yaml만 커밋)
+profile.yaml
+profile.json
+.env
+.env.*
+*.local.json
+
+# 업무 문서 원본·이미지
+*.hwp
+*.hwpx
+*.pdf
+*.docx
+*.xlsx
+*.png
+*.jpg
+
+# 배포용 패키지
+*.zip
+*.skill

@@ -1,0 +1,17 @@
+{
+  "name": "byungiri-committee",
+  "owner": {
+    "name": "기술법인 진성 (Jinseong Technical Corporation)"
+  },
+  "metadata": {
+    "description": "기술법인 진성이 기술사 실무에 쓰는 Claude 플러그인"
+  },
+  "plugins": [
+    {
+      "name": "committee-recommendation-application",
+      "source": "./",
+      "description": "협회 경유 위원 추천 신청서류 작성과 직인 요청 메일 초안 작성 스킬",
+      "version": "1.0.0"
+    }
+  ]
+}

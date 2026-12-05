@@ -1,0 +1,64 @@
+# 위원 추천 신청 스킬 — 이력 파일 견본
+# 이 파일을 복사해 본인 정보로 바꾼 뒤 아래 위치에 두십시오.
+#   Windows : %USERPROFILE%\.committee-recommendation\profile.yaml
+#   macOS/Linux : ~/.committee-recommendation/profile.yaml
+# 아래 값은 모두 견본입니다. 실제 개인정보가 담긴 이 파일은 공개 저장소에 올리지 마십시오.
+
+# ── 피추천인(본인) 정보 ──────────────────────────────
+name: 홍길동
+birth_date: "1980. 01. 01."          # 추천서·메일에 적는 형식 그대로
+phone: 010-0000-0000
+email: example@example.com
+organization: ○○기술사사무소           # 소속(법인·사무소명)
+position: 대표                         # 직위
+title_short: 정보통신기술사            # 메일 제목·인사말에 붙는 짧은 직함
+address: 경기도 ○○시 ○○구 ○○로 00
+
+qualifications:                        # 추천서·추천명단과 같은 표기로
+  - name: 정보통신기술사
+    acquired: "2015. 01."
+  - name: 가치공학전문가(KCVS)
+    acquired: "2020. 01."
+
+education:
+  - degree: 공학석사
+    school: ○○대학교 대학원
+    major: 전자공학
+    graduated: "2010. 02."
+
+career:                                # 추천명단 「주요 경력」 등에 사용
+  - period: "2015. 03. ~ 현재"
+    organization: ○○기술사사무소
+    role: 대표, 정보통신 설계·감리
+
+committees:                            # 추천서에 적는 위원 활동. 증빙은 하나씩만
+  - name: ○○시 공동주택 품질점검단 위원
+    period: "2024. 01. ~ 2025. 12."
+    evidence: 위원증빙\○○시_품질점검단_위촉장.pdf   # paths.evidence 기준 상대 경로
+  - name: ○○공사 기술자문위원
+    period: "2023. 05. ~ 2025. 04."
+    evidence: 위원증빙\○○공사_기술자문위원_위촉장.pdf
+
+# ── 추천기관(협회) ───────────────────────────────────
+# 추천서의 「추천기관장」란과 직인 요청 메일 수신자에 쓰입니다. 소속 협회에 맞게 바꾸십시오.
+recommender:
+  name: (사)○○기술사회
+  head_title: 회장                     # 「추천기관장 : (사)○○기술사회 회장 (직인)」
+  contact_title: 사무국 담당자님        # 메일 첫 줄 호칭
+  email: office@example.org            # 참고용. 메일은 모집 메일에 회신 형태로 만듭니다.
+
+# ── 폴더 위치 ────────────────────────────────────────
+# 본인 PC 경로로 바꾸십시오. 폴더 구조는 evidence-folder-structure.md 참고.
+paths:
+  work_root: D:\위원신청                 # 건별 작업 폴더가 만들어지는 상위 폴더
+  evidence: D:\위원신청\_증빙서류         # 자격증·학위·경력·위원 증빙 원본
+  seal_images: D:\위원신청\_도장서명       # 서명·도장·손글씨 체크 이미지(본인 자산만)
+  employment_cert: D:\위원신청\_증빙서류\재직증명서   # 재직증명서 hwpx 원본 위치
+
+# ── 서명·도장·체크 이미지 ────────────────────────────
+# seal_images 폴더 안의 파일 이름. 같은 종류는 여러 장 두고 돌려 씁니다(references/signature-seal-check-rules.md).
+images:
+  check: [check1.png, check2.png, check3.png]          # 손글씨 V 체크, 투명 배경
+  signature: [sign1.png, sign2.png, sign3.png]        # 필기체 서명
+  handwritten_name: [name1.png, name2.png]            # 성명 자필
+  personal_seal: [seal.png]                           # 개인 도장, 배경 제거본 권장
